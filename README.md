@@ -1,17 +1,17 @@
 # 每日信息简报
 
-> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2026-12-12 19:43:46 · 当天新文章带 🌈 标志
+> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2026-12-13 17:26:31 · 当天新文章带 🌈 标志
 
 ## 科技资讯
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| K001 | 少数派 | 数字工具与效率方法 | [‣ 如何看待可穿戴设备给出的健康建议？ 🌈 2026-12-12](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)<br/>[‣ 2026 全球主流 AI 大模型实测盘点 🌈 2026-12-12](https://sspai.com/post/120297) | [订阅地址](https://sspai.com/feed) |
+| K001 | 少数派 | 数字工具与效率方法 | [‣ 我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告 🌈 2026-12-13](https://sspai.com/post/118271)<br/>[‣ 如何看待可穿戴设备给出的健康建议？ 🌈 2026-12-13](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices) | [订阅地址](https://sspai.com/feed) |
 | K002 | 36氪 | 创投与科技资讯 | [暂无法通过爬虫获取信息, 点击进入源网站主页](https://36kr.com) | [订阅地址](https://36kr.com/feed) |
-| K003 | 爱范儿 | 消费科技与新品 | [‣ 这颗星球，总有一些生命让人念念不忘 🌈 2026-12-12](https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司 🌈 2026-12-12](https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
-| K004 | Solidot | 开源与极客新闻 | [‣ Dario Amodei 想要杀死开放权重模型 \| 2026-12-11](https://www.solidot.org/story?sid=86148)<br/>[‣ 寒冷的天气有助于缓解忧郁症 \| 2026-12-11](https://www.solidot.org/story?sid=86147) | [订阅地址](https://www.solidot.org/index.rss) |
-| K005 | The Verge | 英文科技媒体 | [‣ Google’s SynthID Detector is checking for C2PA metadata now \| 2026-12-11](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)<br/>[‣ The best microSD Express card for the Switch 2 is the cheapest one you can find \| 2026-12-11](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy) | [订阅地址](https://www.theverge.com/rss/index.xml) |
-| K006 | Ars Technica | 英文科技深度报道 | [‣ Astronaut, others' letters to Arthur C. Clarke need your help digitizing 🌈 2026-12-12](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/)<br/>[‣ As medical bills crush Americans, healthcare CEOs take home $4.3B: Report 🌈 2026-12-12](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
+| K003 | 爱范儿 | 消费科技与新品 | [‣ 刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜 🌈 2026-12-13](https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 这颗星球，总有一些生命让人念念不忘 🌈 2026-12-13](https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
+| K004 | Solidot | 开源与极客新闻 | [‣ 德州拟建数据中心项目大部分未找到客户 \| 2026-12-12](https://www.solidot.org/story?sid=86153)<br/>[‣ OpenWrt 项目缩短稳定版本的支持时间 \| 2026-12-12](https://www.solidot.org/story?sid=86152) | [订阅地址](https://www.solidot.org/index.rss) |
+| K005 | The Verge | 英文科技媒体 | [‣ Researchers derailed AI cyberattacks with video games \| 2026-12-12](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)<br/>[‣ I tested a bunch of Switch 2 screen protectors, and these are the best \| 2026-12-12](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte) | [订阅地址](https://www.theverge.com/rss/index.xml) |
+| K006 | Ars Technica | 英文科技深度报道 | [‣ For sale: Custom space program, ready to launch \| 2026-12-12](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/)<br/>[‣ Astronaut, others' letters to Arthur C. Clarke need your help digitizing \| 2026-12-12](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
 
 ## 技术博客
 
@@ -27,8 +27,8 @@
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
 | D001 | GitHub Trending | 每日热门开源项目（全语言） | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/github/trending/daily/any) |
-| D002 | V2EX 热门 | 开发者社区热议 | [‣ GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距 🌈 2026-12-12](https://www.v2ex.com/t/1264108)<br/>[‣ 何去，何从 🌈 2026-12-12](https://www.v2ex.com/t/1264100) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
-| D003 | Hacker News | 英文技术社区头版 | [‣ LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage 🌈 2026-12-12](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)<br/>[‣ One-shot fifteen minute game creation as an AI benchmark 🌈 2026-12-12](https://news.ycombinator.com/item?id=50864361) | [订阅地址](https://hnrss.org/frontpage) |
+| D002 | V2EX 热门 | 开发者社区热议 | [‣ \[AIask\]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。 🌈 2026-12-13](https://www.v2ex.com/t/1264250)<br/>[‣ macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码） 🌈 2026-12-13](https://www.v2ex.com/t/1264242) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
+| D003 | Hacker News | 英文技术社区头版 | [‣ Oxford Handbooks 🌈 2026-12-13](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)<br/>[‣ Memory safe C and C++, checked at compile time 🌈 2026-12-13](https://safe-c-project.github.io/) | [订阅地址](https://hnrss.org/frontpage) |
 
 ## 热榜快讯
 
@@ -36,13 +36,13 @@
 | --- | --- | --- | --- | --- |
 | H001 | 微博热搜 | 全网热点风向标 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/weibo/search/hot) |
 | H002 | 百度热搜 | 搜索热点风向 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/baidu/top) |
-| H003 | 知乎热榜 | 深度讨论热点 | [‣ 国家电网通报招考撞题，已报案并将重新组织电工类招考，如何看待此处理？若查实，涉事者将承担哪些法律责任？ 🌈 2026-12-12](https://www.zhihu.com/question/2115142214062041061)<br/>[‣ 如何评价 2026 年 12 月英语六级考试？你考得怎么样？ 🌈 2026-12-12](https://www.zhihu.com/question/2115098671079617738) | [订阅地址](http://rsshub:1200/zhihu/hot) |
-| H004 | B站排行榜 | 全站热门视频 | [‣ 我用10000张卡纸，做星月夜 \| 2026-12-11](https://www.bilibili.com/video/BV1J8CtzBE6k)<br/>[‣ 《影之刃零》TGA2026 获最佳动作游戏 \| 2026-12-11](https://www.bilibili.com/video/BV1uSCtzREbz) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
+| H003 | 知乎热榜 | 深度讨论热点 | [‣ 王楚钦 3-4 不敌巴西选手雨果，无缘 2026 WTT 香港总决赛男单决赛，怎样评价本场比赛？ 🌈 2026-12-13](https://www.zhihu.com/question/2115454265313583803)<br/>[‣ 如何看待：前OpenAI研究员调查声称，国产大模型仍依赖英伟达卡训练，以及昇腾超节点依赖英伟达网卡？ 🌈 2026-12-13](https://www.zhihu.com/question/2115395220225385891) | [订阅地址](http://rsshub:1200/zhihu/hot) |
+| H004 | B站排行榜 | 全站热门视频 | [‣ 【AI娘在大学】9~12集合集篇【AI整活放映厅】 \| 2026-12-12](https://www.bilibili.com/video/BV1TZywz7EAK)<br/>[‣ 新番时光机！太逆天了！十年前的观众都在看什么？「2016年10月篇」泛式 \| 2026-12-12](https://www.bilibili.com/video/BV15kywztEF9) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
 | H005 | 豆瓣正在热映 | 影讯速览 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/douban/movie/playing) |
 
 ## 英文媒体
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| E001 | TechCrunch | 创投资讯 | [‣ Zoox co-founder’s newest project is a shape-shifting delivery robot 🌈 2026-12-12](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)<br/>[‣ SpaceX is building a 64-foot wall around its data center. Will it stop complaints? 🌈 2026-12-12](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) | [订阅地址](https://techcrunch.com/feed/) |
+| E001 | TechCrunch | 创投资讯 | [‣ Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party \| 2026-12-12](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)<br/>[‣ Google may have paused its work with data labeling startup Mercor \| 2026-12-12](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) | [订阅地址](https://techcrunch.com/feed/) |
 | E002 | MIT Technology Review | 技术趋势深度 | [‣ Why dim software factories are the way forward \| 2026-12-11](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)<br/>[‣ The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan \| 2026-12-11](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) | [订阅地址](https://www.technologyreview.com/feed/) |
