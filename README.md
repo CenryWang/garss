@@ -1,17 +1,17 @@
 # 每日信息简报
 
-> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2026-12-31 10:09:28 · 当天新文章带 🌈 标志
+> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2027-01-01 10:27:42 · 当天新文章带 🌈 标志
 
 ## 科技资讯
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| K001 | 少数派 | 数字工具与效率方法 | [‣ 派早报：阿里巴巴推出 Qwen 系列新款模型等 🌈 2026-12-31](https://sspai.com/post/121983)<br/>[‣ 抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道 🌈 2026-12-31](https://sspai.com/post/121517) | [订阅地址](https://sspai.com/feed) |
+| K001 | 少数派 | 数字工具与效率方法 | [‣ 新玩意 258｜少数派的编辑们最近买了啥？ \| 2026-12-31](https://sspai.com/post/122084)<br/>[‣ 告别 2026，用这些数据回顾这一年 \| 2026-12-31](https://sspai.com/post/121840) | [订阅地址](https://sspai.com/feed) |
 | K002 | 36氪 | 创投与科技资讯 | [暂无法通过爬虫获取信息, 点击进入源网站主页](https://36kr.com) | [订阅地址](https://36kr.com/feed) |
-| K003 | 爱范儿 | 消费科技与新品 | [‣ 比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意 🌈 2026-12-31](https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可 🌈 2026-12-31](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
-| K004 | Solidot | 开源与极客新闻 | [‣ 哈勃发现一颗正被母星磁虹吸的行星 \| 2026-12-30](https://www.solidot.org/story?sid=86301)<br/>[‣ SpaceX 计划建造月球通信网络 \| 2026-12-30](https://www.solidot.org/story?sid=86300) | [订阅地址](https://www.solidot.org/index.rss) |
-| K005 | The Verge | 英文科技媒体 | [‣ The EPA won’t pull the plug on its online archive just yet \| 2026-12-30](https://www.theverge.com/policy/1063798/epa-web-archive-delay)<br/>[‣ Trump signs ban on prediction market gambling involving war and death \| 2026-12-30](https://www.theverge.com/news/1063637/death-bets-prediction-market-law) | [订阅地址](https://www.theverge.com/rss/index.xml) |
-| K006 | Ars Technica | 英文科技深度报道 | [‣ Do drummers face higher death risk? An analysis of the Spinal Tap curse \| 2026-12-30](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)<br/>[‣ The Trump Administration doesn't have a science policy; it has four \| 2026-12-30](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
+| K003 | 爱范儿 | 消费科技与新品 | [‣ 早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝 🌈 2027-01-01](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖 🌈 2027-01-01](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
+| K004 | Solidot | 开源与极客新闻 | [‣ 4chan 全站限制色情内容 \| 2026-12-31](https://www.solidot.org/story?sid=86312)<br/>[‣ 职业经理人担任 CEO 的企业更可能降低薪水 \| 2026-12-31](https://www.solidot.org/story?sid=86311) | [订阅地址](https://www.solidot.org/index.rss) |
+| K005 | The Verge | 英文科技媒体 | [‣ What made California storms bad enough to postpone the Rose Parade \| 2026-12-31](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)<br/>[‣ 2026: a year in art on The Verge \| 2026-12-31](https://www.theverge.com/tech/1063368/art-2026-best) | [订阅地址](https://www.theverge.com/rss/index.xml) |
+| K006 | Ars Technica | 英文科技深度报道 | [‣ Amazon's “indigenous breads,” thought to be a fungus, were actually bread \| 2026-12-31](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)<br/>[‣ The best cars Ars Technica drove in 2026 \| 2026-12-31](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
 
 ## 技术博客
 
@@ -27,8 +27,8 @@
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
 | D001 | GitHub Trending | 每日热门开源项目（全语言） | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/github/trending/daily/any) |
-| D002 | V2EX 热门 | 开发者社区热议 | [‣ 应该怎么样和低认知父母相处？ 🌈 2026-12-31](https://www.v2ex.com/t/1268918)<br/>[‣ 小孩和谁姓的问题 🌈 2026-12-31](https://www.v2ex.com/t/1268790) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
-| D003 | Hacker News | 英文技术社区头版 | [‣ Computer, Please 🌈 2026-12-31](https://computerplease.dev/)<br/>[‣ How to install Anubis on SteamOS 🌈 2026-12-31](https://xeiaso.net/blog/2026/anubis-steam-deck/) | [订阅地址](https://hnrss.org/frontpage) |
+| D002 | V2EX 热门 | 开发者社区热议 | [‣ 总成为被排挤的人 \| 2026-12-31](https://www.v2ex.com/t/1269151)<br/>[‣ 有必要 claude 吗？ \| 2026-12-31](https://www.v2ex.com/t/1269135) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
+| D003 | Hacker News | 英文技术社区头版 | [‣ Interesting Research from 1926 🌈 2027-01-01](https://bcmullins.github.io/research-from-1926/)<br/>[‣ From Requests to Programs: Agent-Aware Scheduling in vLLM-Router 🌈 2027-01-01](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling) | [订阅地址](https://hnrss.org/frontpage) |
 
 ## 热榜快讯
 
@@ -36,13 +36,13 @@
 | --- | --- | --- | --- | --- |
 | H001 | 微博热搜 | 全网热点风向标 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/weibo/search/hot) |
 | H002 | 百度热搜 | 搜索热点风向 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/baidu/top) |
-| H003 | 知乎热榜 | 深度讨论热点 | [‣ 小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？ 🌈 2026-12-31](https://www.zhihu.com/question/2121887157921118014)<br/>[‣ 冒充警察殴打少年案一审宣判，涉事三人分别获刑一年、九个月和八个月，均宣告缓刑，如何从法律角度解读？ 🌈 2026-12-31](https://www.zhihu.com/question/2121718826803000185) | [订阅地址](http://rsshub:1200/zhihu/hot) |
-| H004 | B站排行榜 | 全站热门视频 | [‣ 在你首页上躺一会 \| 2026-12-30](https://www.bilibili.com/video/BV1Yw22znEgh)<br/>[‣ Roblox 伪人沙威玛：异常 \| 2026-12-30](https://www.bilibili.com/video/BV1bN2yz6E4r) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
+| H003 | 知乎热榜 | 深度讨论热点 | [‣ 如何看待12月31日长江存储科创板IPO中止审核？ \| 2026-12-31](https://www.zhihu.com/question/2122053218972848710)<br/>[‣ 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？ \| 2026-12-31](https://www.zhihu.com/question/2122045653853409331) | [订阅地址](http://rsshub:1200/zhihu/hot) |
+| H004 | B站排行榜 | 全站热门视频 | [‣ 《明日方舟》SideStory「再造霸迩萨」活动宣传PV \| 2026-12-31](https://www.bilibili.com/video/BV1bZ2DzbEPD)<br/>[‣ 一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】 \| 2026-12-31](https://www.bilibili.com/video/BV1aK2UzxEdd) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
 | H005 | 豆瓣正在热映 | 影讯速览 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/douban/movie/playing) |
 
 ## 英文媒体
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| E001 | TechCrunch | 创投资讯 | [‣ Is Kalshi stacked against the little guy? \| 2026-12-30](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)<br/>[‣ The worst hacks, breaches, and cyberattacks of 2026 \| 2026-12-30](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/) | [订阅地址](https://techcrunch.com/feed/) |
-| E002 | MIT Technology Review | 技术趋势深度 | [‣ Job titles of the future: Neural implant trainer \| 2026-12-30](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/)<br/>[‣ Here are the climate highs and lows of 2026 \| 2026-12-30](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/) | [订阅地址](https://www.technologyreview.com/feed/) |
+| E001 | TechCrunch | 创投资讯 | [‣ The government squeezes in one more startup stake before 2027 🌈 2027-01-01](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)<br/>[‣ AI is coming up with math that even experts find strange 🌈 2027-01-01](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) | [订阅地址](https://techcrunch.com/feed/) |
+| E002 | MIT Technology Review | 技术趋势深度 | [‣ How Copenhagen charts a path forward for clean shipping \| 2026-12-31](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/)<br/>[‣ Job titles of the future: Neural implant trainer \| 2026-12-31](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) | [订阅地址](https://www.technologyreview.com/feed/) |
