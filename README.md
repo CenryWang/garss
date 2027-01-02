@@ -1,17 +1,17 @@
 # 每日信息简报
 
-> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2027-01-01 10:27:42 · 当天新文章带 🌈 标志
+> 精选 RSS 订阅聚合 · 已收录 20 个源 · 生成时间 2027-01-02 10:26:00 · 当天新文章带 🌈 标志
 
 ## 科技资讯
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| K001 | 少数派 | 数字工具与效率方法 | [‣ 新玩意 258｜少数派的编辑们最近买了啥？ \| 2026-12-31](https://sspai.com/post/122084)<br/>[‣ 告别 2026，用这些数据回顾这一年 \| 2026-12-31](https://sspai.com/post/121840) | [订阅地址](https://sspai.com/feed) |
+| K001 | 少数派 | 数字工具与效率方法 | [‣ 本周看什么 \| 最近值得一看的 9 部作品 \| 2027-01-01](https://sspai.com/post/122079)<br/>[‣ 新玩意 258｜少数派的编辑们最近买了啥？ \| 2027-01-01](https://sspai.com/post/122084) | [订阅地址](https://sspai.com/feed) |
 | K002 | 36氪 | 创投与科技资讯 | [暂无法通过爬虫获取信息, 点击进入源网站主页](https://36kr.com) | [订阅地址](https://36kr.com/feed) |
-| K003 | 爱范儿 | 消费科技与新品 | [‣ 早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝 🌈 2027-01-01](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖 🌈 2027-01-01](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
-| K004 | Solidot | 开源与极客新闻 | [‣ 4chan 全站限制色情内容 \| 2026-12-31](https://www.solidot.org/story?sid=86312)<br/>[‣ 职业经理人担任 CEO 的企业更可能降低薪水 \| 2026-12-31](https://www.solidot.org/story?sid=86311) | [订阅地址](https://www.solidot.org/index.rss) |
-| K005 | The Verge | 英文科技媒体 | [‣ What made California storms bad enough to postpone the Rose Parade \| 2026-12-31](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)<br/>[‣ 2026: a year in art on The Verge \| 2026-12-31](https://www.theverge.com/tech/1063368/art-2026-best) | [订阅地址](https://www.theverge.com/rss/index.xml) |
-| K006 | Ars Technica | 英文科技深度报道 | [‣ Amazon's “indigenous breads,” thought to be a fungus, were actually bread \| 2026-12-31](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)<br/>[‣ The best cars Ars Technica drove in 2026 \| 2026-12-31](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
+| K003 | 爱范儿 | 消费科技与新品 | [‣ 早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝 \| 2027-01-01](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)<br/>[‣ 刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖 \| 2027-01-01](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign) | [订阅地址](https://www.ifanr.com/feed) |
+| K004 | Solidot | 开源与极客新闻 | [‣ 2026 年可能是程序员停止手写代码的第一年 \| 2027-01-01](https://www.solidot.org/story?sid=86317)<br/>[‣ 英国对未成年人的终身禁烟令正式生效 \| 2027-01-01](https://www.solidot.org/story?sid=86316) | [订阅地址](https://www.solidot.org/index.rss) |
+| K005 | The Verge | 英文科技媒体 | [‣ Plaud says a hacker may have accessed your private recordings and conversations \| 2027-01-01](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)<br/>[‣ Google raises Pixel 11 prices by up to $350 \| 2027-01-01](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike) | [订阅地址](https://www.theverge.com/rss/index.xml) |
+| K006 | Ars Technica | 英文科技深度报道 | [‣ Exotic quantum vortexes can be modeled with soap bubbles \| 2027-01-01](https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/)<br/>[‣ Bacterial debris can reset cells' internal clocks \| 2027-01-01](https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/) | [订阅地址](https://feeds.arstechnica.com/arstechnica/index) |
 
 ## 技术博客
 
@@ -27,8 +27,8 @@
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
 | D001 | GitHub Trending | 每日热门开源项目（全语言） | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/github/trending/daily/any) |
-| D002 | V2EX 热门 | 开发者社区热议 | [‣ 总成为被排挤的人 \| 2026-12-31](https://www.v2ex.com/t/1269151)<br/>[‣ 有必要 claude 吗？ \| 2026-12-31](https://www.v2ex.com/t/1269135) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
-| D003 | Hacker News | 英文技术社区头版 | [‣ Interesting Research from 1926 🌈 2027-01-01](https://bcmullins.github.io/research-from-1926/)<br/>[‣ From Requests to Programs: Agent-Aware Scheduling in vLLM-Router 🌈 2027-01-01](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling) | [订阅地址](https://hnrss.org/frontpage) |
+| D002 | V2EX 热门 | 开发者社区热议 | [‣ 一个自动标注难词的 实时翻译字幕 app，送兑换码 \| 2027-01-01](https://www.v2ex.com/t/1269358)<br/>[‣ 昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？ \| 2027-01-01](https://www.v2ex.com/t/1269336) | [订阅地址](http://rsshub:1200/v2ex/topics/hot) |
+| D003 | Hacker News | 英文技术社区头版 | [‣ 174 new Polymarket accounts bet 18.6x normal before the Iran strike 🌈 2027-01-02](https://www.petervijeh.com/projects/iran-strike)<br/>[‣ 2026 in LLMs: The year of tools in a loop 🌈 2027-01-02](https://simonwillison.net/2027/Jan/1/2026-in-llms/) | [订阅地址](https://hnrss.org/frontpage) |
 
 ## 热榜快讯
 
@@ -36,13 +36,13 @@
 | --- | --- | --- | --- | --- |
 | H001 | 微博热搜 | 全网热点风向标 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/weibo/search/hot) |
 | H002 | 百度热搜 | 搜索热点风向 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/baidu/top) |
-| H003 | 知乎热榜 | 深度讨论热点 | [‣ 如何看待12月31日长江存储科创板IPO中止审核？ \| 2026-12-31](https://www.zhihu.com/question/2122053218972848710)<br/>[‣ 听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？ \| 2026-12-31](https://www.zhihu.com/question/2122045653853409331) | [订阅地址](http://rsshub:1200/zhihu/hot) |
-| H004 | B站排行榜 | 全站热门视频 | [‣ 《明日方舟》SideStory「再造霸迩萨」活动宣传PV \| 2026-12-31](https://www.bilibili.com/video/BV1bZ2DzbEPD)<br/>[‣ 一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】 \| 2026-12-31](https://www.bilibili.com/video/BV1aK2UzxEdd) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
+| H003 | 知乎热榜 | 深度讨论热点 | [‣ 消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？ \| 2027-01-01](https://www.zhihu.com/question/2122599232750347990)<br/>[‣ 怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？ \| 2027-01-01](https://www.zhihu.com/question/2122456834690832045) | [订阅地址](http://rsshub:1200/zhihu/hot) |
+| H004 | B站排行榜 | 全站热门视频 | [‣ 替法老疼的人，是怎么做出来的？设计思路分享 \| 2027-01-01](https://www.bilibili.com/video/BV1Mx2azBEcV)<br/>[‣ 【完整版】2027年天安门广场第一场升国旗仪式 \| 2027-01-01](https://www.bilibili.com/video/BV1Kt28zbEuA) | [订阅地址](http://rsshub:1200/bilibili/ranking) |
 | H005 | 豆瓣正在热映 | 影讯速览 | [暂无法通过爬虫获取信息, 点击进入源网站主页](http://rsshub:1200) | [订阅地址](http://rsshub:1200/douban/movie/playing) |
 
 ## 英文媒体
 
 | 编号 | 名称 | 描述 | 最新内容 | 订阅地址 |
 | --- | --- | --- | --- | --- |
-| E001 | TechCrunch | 创投资讯 | [‣ The government squeezes in one more startup stake before 2027 🌈 2027-01-01](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)<br/>[‣ AI is coming up with math that even experts find strange 🌈 2027-01-01](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) | [订阅地址](https://techcrunch.com/feed/) |
-| E002 | MIT Technology Review | 技术趋势深度 | [‣ How Copenhagen charts a path forward for clean shipping \| 2026-12-31](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/)<br/>[‣ Job titles of the future: Neural implant trainer \| 2026-12-31](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) | [订阅地址](https://www.technologyreview.com/feed/) |
+| E001 | TechCrunch | 创投资讯 | [‣ How to regain control of your feed if you’re sticking with social media \| 2027-01-01](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)<br/>[‣ SPACs are back, and robot makers are lining up to use them \| 2027-01-01](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/) | [订阅地址](https://techcrunch.com/feed/) |
+| E002 | MIT Technology Review | 技术趋势深度 | [‣ Until breathing feels good \| 2027-01-01](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/)<br/>[‣ How Copenhagen charts a path forward for clean shipping \| 2027-01-01](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/) | [订阅地址](https://www.technologyreview.com/feed/) |
